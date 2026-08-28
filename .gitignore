@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+ENV/
+env/
+
+# Environment files
+.env
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Node (if any tooling added later)
+node_modules/
+
+# ML model caches (not needed for this project)
+*.bin
+*.onnx
+*.pt
+*.pkl
+cache/
+
+# Local database files
+*.db
+*.sqlite3
+
+# Logs
+*.log
+
+# Extension package output
+*.zip
+
+# Hugging Face cache
+hf_cache/
+
+# Temporary files
+*.tmp
+*.bak
+*.orig
+
+# Python bytecache variants
+__pypackages__/
