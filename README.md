@@ -1,8 +1,39 @@
-# URL Phishing Detector
+<p align="center">
+  <h1 align="center">URL Phishing Detector</h1>
+  <p align="center">AI-assisted URL phishing detection with a Chrome extension — SSL, WHOIS, DNS, typosquatting, and heuristic risk scoring.</p>
+</p>
 
-A lightweight browser extension + backend that scans URLs for phishing, malware, and other threats in real time.
+<p align="center">
+  <a href="https://www.python.org/downloads/"><img src="https://img.shields.io/badge/python-3.8+-3776AB?logo=python&logoColor=white" alt="Python"></a>
+  <a href="https://fastapi.tiangolo.com/"><img src="https://img.shields.io/badge/FastAPI-009688?logo=fastapi&logoColor=white" alt="FastAPI"></a>
+  <a href="https://developer.chrome.com/docs/extensions/"><img src="https://img.shields.io/badge/Chrome_Extension-MV3-4285F4?logo=googlechrome&logoColor=white" alt="Chrome Extension MV3"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-green" alt="License: MIT"></a>
+</p>
 
-Drop the extension into Chrome, run the Python backend, and click **Scan** on any page.
+---
+
+A lightweight browser extension + backend that scans URLs for phishing, malware, and other threats in real time. Drop the extension into Chrome, run the Python backend, and click **Scan** on any page.
+
+## Features
+
+- **SSL Certificate Validation** — checks certificate chain, expiry, and issuer trust
+- **WHOIS Domain Intelligence** — domain age, registrar, and registration details
+- **DNS Resolution** — A/AAAA/MX/TXT record analysis and anomaly detection
+- **Typosquatting Detection** — Levenshtein distance, homoglyphs, and keyword stuffing
+- **Certificate Transparency** — monitors CT logs for suspicious certificate issuance
+- **Subdomain Enumeration** — detects excessive or suspicious subdomain depth
+- **IP Geolocation & Reputation** — locates servers and flags high-risk regions
+- **Heuristic Rule Engine** — ~40 hand-crafted rules for known phishing patterns
+- **Risk Scoring** — 0–100 score with SAFE / SUSPICIOUS / MALICIOUS verdict
+- **Chrome Extension** — one-click scanning with a skeuomorphic gauge UI
+
+## Demo
+
+<!-- Replace this with an actual screenshot or GIF once captured -->
+<!-- Place your image at docs/screenshot.png and uncomment the line below -->
+<!-- ![Extension popup showing a scan result](docs/screenshot.png) -->
+
+*Screenshots coming soon — load the extension and try it yourself!*
 
 ## How It Works
 
@@ -27,7 +58,7 @@ url-phishing-detector/
 │   ├── routes/
 │   │   └── extension.py        # /api/extension/scan & /api/extension/status
 │   └── modules/
-│       ├── url_intelligence.py # Core analysis pipeline (ML removed)
+│       ├── url_intelligence.py # Core analysis pipeline
 │       └── rule_engine.py      # Heuristic rule engine
 ├── extension/                  # Chrome extension (load as unpacked)
 │   ├── manifest.json
@@ -41,6 +72,7 @@ url-phishing-detector/
 ├── .gitignore
 ├── CONTRIBUTING.md
 ├── LICENSE
+├── CHANGELOG.md
 └── package_extension.py
 ```
 
@@ -50,7 +82,7 @@ url-phishing-detector/
 
 ```bash
 # Clone the repo
-git clone https://github.com/your-username/url-phishing-detector.git
+git clone https://github.com/sachikavr-ux/url-phishing-detector.git
 cd url-phishing-detector
 
 # Create virtual environment
@@ -113,6 +145,14 @@ This is a trimmed version of a larger platform. The following were intentionally
 - **Database** — no persistence; all analysis is stateless
 - **Authentication** — no auth layer; intended for local use
 
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md) for development setup and guidelines.
+
 ## License
 
 MIT — see [LICENSE](LICENSE).
+
+## Disclaimer
+
+This tool is provided for **educational and defensive security research purposes only**. It should not be relied upon as the sole source of truth for phishing decisions. Always use multiple verification methods and exercise caution when visiting unfamiliar URLs. The authors assume no responsibility for misuse.

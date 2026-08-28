@@ -15,7 +15,7 @@ Contributions are welcome! Here's how to get started:
 
 ```bash
 # Clone your fork
-git clone https://github.com/your-username/url-phishing-detector.git
+git clone https://github.com/sachikavr-ux/url-phishing-detector.git
 cd url-phishing-detector
 
 # Create virtual environment
@@ -24,7 +24,7 @@ source .venv/bin/activate  # Linux/Mac
 # .venv\Scripts\activate   # Windows
 
 # Install dependencies
-pip install -r backend/requirements.txt
+pip install -r requirements.txt
 
 # Start the backend
 uvicorn backend.main:app --port 8001
